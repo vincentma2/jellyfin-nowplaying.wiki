@@ -2,4 +2,4 @@ jellyfin-nowplaying wiki
 
 [Get Started](./Installation)
 
-add link to troubleshooting page
+[AAAA HELP ME ITS NOT WORKING](./Troubleshooting)
