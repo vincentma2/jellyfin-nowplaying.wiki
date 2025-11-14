@@ -1,5 +1,5 @@
 jellyfin-nowplaying wiki
 
-add link to installation page
+[Get Started](./Installation)
 
 add link to troubleshooting page
