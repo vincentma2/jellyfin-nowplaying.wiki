@@ -1,0 +1,5 @@
+jellyfin-nowplaying wiki
+
+add link to installation page
+
+add link to troubleshooting page
